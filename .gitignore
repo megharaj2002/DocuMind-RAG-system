@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+
+# Environment secrets (never commit real keys)
+.env
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build artifacts
+frontend/dist/
+frontend/build/
+
+# Backend data (generated at runtime)
+backend/data/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Test files (not part of the deliverable)
+sample.txt
+backend/verify_rag.py
